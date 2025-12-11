@@ -1,0 +1,30 @@
+#horizontal-bar {
+    position: fixed;
+    top: 0; /* Ajuste para ficar abaixo do header, se necessário (ex: top: 100px; se o header tiver 100px de altura) */
+    left: 0;
+    width: 100%; /* Ocupa toda a largura da tela */
+    height: 60px; /* Altura da barra */
+    background-color: #005415fa; /* Cor de fundo */
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1); /* Sombra para destacar */
+    z-index: 1000; /* Fica acima do conteúdo */
+    display: flex;
+    flex-direction: row; /* Alinha os itens horizontalmente */
+    align-items: center; /* Centraliza verticalmente */
+    justify-content: space-around; /* Espaça os itens uniformemente */
+    padding: 0 20px; /* Espaçamento lateral */
+    overflow-x: auto; /* Permite scroll horizontal se houver muitos itens */
+    white-space: nowrap; /* Evita quebra de linha */
+}
+
+#horizontal-bar a {
+    color: white;
+    font-size: 24px; /* Tamanho dos ícones */
+    text-decoration: none;
+    transition: transform 0.3s, color 0.3s;
+    padding: 10px; /* Espaçamento ao redor de cada ícone */
+}
+
+#horizontal-bar a:hover {
+    transform: scale(1.2); /* Efeito de zoom ao hover */
+    color: #ffd700; /* Muda cor ao hover, opcional */
+}
